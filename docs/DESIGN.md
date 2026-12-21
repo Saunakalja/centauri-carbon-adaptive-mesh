@@ -56,7 +56,7 @@ stale request cannot leak into a later normal mesh.
 - Errors: `Printer::invoke_shutdown` plus the UI probe-state callback with state 2, the
   same sequence the firmware uses when probing fails. The screen shows ErrorCode 502.
 - Logging uses the firmware's own logger with tag `bed_mesh`; every line contains
-  `ADAPTIVE`.
+  `ADAPTIVE`. On the printer the lines end up in `/board-resource/log*`.
 
 ## Verification
 
@@ -69,6 +69,8 @@ stale request cannot leak into a later normal mesh.
   that both caves are still zero before writing.
 - A load test under qemu-arm-static in the OC 0.3.0 root filesystem gave the same file
   accesses and the same initial program break for the original and the patched binary.
+- On a real CC1 (OC 0.3.0): a print with `ADAPTIVE=1` probed a 4 × 4 grid over the
+  print area only and printed normally; prints without `ADAPTIVE` behave as before.
 
 ## Known limits
 

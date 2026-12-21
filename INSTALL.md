@@ -84,10 +84,15 @@ Change the start G-code and the adaptive bed mesh settings as described in the
 grep -a -r "ADAPTIVE" /board-resource/log*
 ```
 
-A successful run logs three lines: `ADAPTIVE=1 requested ...`,
-`ADAPTIVE mesh NxN X ... Y ...` and `ADAPTIVE mesh active (RAM only, profile not saved)`.
-(The log location is where the firmware's own logger writes; please report if you find
-the lines elsewhere.)
+A successful run logs three lines, for example:
+
+```
+/board-resource/log2:[bed_mesh][354][Info][1701577]:ADAPTIVE=1 requested X 101.678..138.323 Y 109.677..146.323, 4x4
+/board-resource/log2:[bed_mesh][414][Info][1701696]:ADAPTIVE mesh 4x4 X 101.678..138.323 Y 109.677..146.323
+/board-resource/log2:[bed_mesh][423][Info][1789243]:ADAPTIVE mesh active (RAM only, profile not saved)
+```
+
+The number in the file name changes as the firmware rotates its logs.
 
 If a parameter is wrong (for example a slicer placeholder was not replaced), the
 printer stops before probing, the same way as on a probing error. The screen then shows

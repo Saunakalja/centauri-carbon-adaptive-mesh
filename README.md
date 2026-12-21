@@ -8,10 +8,12 @@ that the print uses, fresh before every print.
 
 Not affiliated with Elegoo or the OpenCentauri project.
 
-> **Status: experimental.** The patch is tested in emulation (350 checks that run the
-> real patched code) and installed on one CC1, where printing without `ADAPTIVE` works
-> as before. Real-hardware testing of `ADAPTIVE=1` is in progress. Use at your own risk
-> and keep the backup described in [INSTALL.md](INSTALL.md).
+> **Status: experimental.** Tested on one CC1 running OC 0.3.0: with `ADAPTIVE=1` the
+> printer probed only the print area (4 × 4 points over about 37 × 37 mm) and printed
+> normally, and printing without `ADAPTIVE` works as before. The code is also tested in
+> emulation (350 checks that run the real patched code). Use at your own risk and keep
+> the backup described in [INSTALL.md](INSTALL.md). Reports from other printers are
+> welcome.
 
 ## What it does
 

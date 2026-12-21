@@ -88,8 +88,15 @@ muuta kaikki käyttämäsi profiilit.
 grep -a -r "ADAPTIVE" /board-resource/log*
 ```
 
-Onnistuneessa ajossa rivejä on kolme: `ADAPTIVE=1 requested …`,
-`ADAPTIVE mesh NxN X … Y …` ja `ADAPTIVE mesh active (RAM only, profile not saved)`.
+Onnistuneessa ajossa rivejä on kolme, esimerkiksi:
+
+```
+/board-resource/log2:[bed_mesh][354][Info][1701577]:ADAPTIVE=1 requested X 101.678..138.323 Y 109.677..146.323, 4x4
+/board-resource/log2:[bed_mesh][414][Info][1701696]:ADAPTIVE mesh 4x4 X 101.678..138.323 Y 109.677..146.323
+/board-resource/log2:[bed_mesh][423][Info][1789243]:ADAPTIVE mesh active (RAM only, profile not saved)
+```
+
+Lokitiedoston numero vaihtelee, koska firmware kierrättää lokejaan.
 
 Jos parametreissa on virhe (esim. Orcan paikkamerkki ei korvautunut), tulostin
 pysähtyy ennen mittausta samalla tavalla kuin mittausvirheessä. Näytöllä näkyy
