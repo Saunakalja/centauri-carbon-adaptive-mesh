@@ -81,7 +81,7 @@ muuta kaikki käyttämäsi profiilit.
 1. Tulosta kerran vanhalla aloituskoodilla (ilman ADAPTIVEa). Toiminnan pitää olla
    kuten ennen.
 2. Tulosta pieni kappale uudella rivillä. Tulostin mittaa vain kappaleen alueen
-   (3×3–6×6 pistettä).
+   (Orcalla 4×4–6×6 pistettä).
 3. Katso lokirivit (tulostimella):
 
 ```

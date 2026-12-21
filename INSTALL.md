@@ -77,7 +77,7 @@ Change the start G-code and the adaptive bed mesh settings as described in the
 1. Print once with your old start G-code (without `ADAPTIVE`). Everything should work
    exactly as before.
 2. Print a small object with the new start G-code line. The printer should probe only
-   the object's area (3 × 3 to 6 × 6 points).
+   the object's area (4 × 4 to 6 × 6 points with OrcaSlicer).
 3. Look for the log lines (printer):
 
 ```

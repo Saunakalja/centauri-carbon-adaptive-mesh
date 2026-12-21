@@ -22,7 +22,8 @@ BED_MESH_CALIBRATE ADAPTIVE=1 MESH_MIN=x0,y0 MESH_MAX=x1,y1 PROBE_COUNT=nx,ny
 ```
 
 - Probes a fresh mesh over the given rectangle only. Old Z values are never reused.
-- The grid is always square: N × N points, N = max(nx, ny), limited to 3–6. The
+- The grid is always square: N × N points, N = max(nx, ny), limited to 3–6
+  (OrcaSlicer always sends at least 4, so in practice 4 × 4 to 6 × 6). The
   rectangle itself can be any shape; X and Y spacing are independent.
 - The area is clamped to the printer's `[bed_mesh] mesh_min` / `mesh_max`
   (20,20 – 246,246 on a stock CC1) and widened to at least 5 mm point spacing when the
